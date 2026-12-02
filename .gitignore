@@ -1,0 +1,30 @@
+# Binaries
+/watcharr
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test output
+*.test
+*.out
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# Env / local config
+.env
+.env.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local deployment (contains secrets) and runtime state
+docker-compose.yml
+data/

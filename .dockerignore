@@ -1,0 +1,4 @@
+.git
+data/
+docker-compose.yml
+*.md
